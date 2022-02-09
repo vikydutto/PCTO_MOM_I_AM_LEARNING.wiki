@@ -1,0 +1,1 @@
+Now that you're here you're ready to install our assests, these things are libraries which contain scripts, prefabs of the UltraLeap plugins: hands, scripts, layers, 3D objects, 2D objects
