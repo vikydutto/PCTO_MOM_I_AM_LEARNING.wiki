@@ -5,23 +5,23 @@ We chose our team name together, we thought about the kids in particular, that a
 
 *** fotina tattica ***
 
-She is our boss: # Vittoria Dutto, alias Viky.
+# Vittoria Dutto, alias Viky the Boss.
 She is our first designer developer ad perfect group manager: she focused in an enormous way on her work as team leader. Every picture in her repository is one of her creation. She also worked on the animations of the game.
 
 *** fotina tattica ***
 
-He’s our game developer: # Carmine Mattia Coppola alias Ciruzzo.
+# Carmine Mattia Coppola alias Whiz.
 He is the actual project manager and game developer: the idea of this work is his, what do you think about it? He would like to hear your feedback!
 
 *** fotina tattica ***
 
-He’s our sound designer and game developer support: # Gabriele Piumatto AKA Piuma.
-This chilling song is created by this dude. He has of course the perfect pitch
+# Gabriele Piumatto AKA Piuma.
+He’s our sound designer and game developer support: these chilling songs are created by this dude. He has of course the perfect pitch, we are glad to say we have the Copyright of these tracks.
 
 *** fotina tattica ***
 
-She’s the audio support designer and support graphic designer: # Francesca Simondi AKA Francy.
-She wrote this team's wiki GitHub.
+# Francesca Simondi AKA Francy.
+She’s the audio support designer, support graphic designer and support code devolper: she wrote the team's wiki GitHub.
 
 
 ![](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/blob/main/FOTO/title.png)
