@@ -4,5 +4,5 @@ Hi everyone and welcome to this fantastic page of our team we are the “Mom I a
 In this page we can tell you about our project:
  - how to [installing Unity and UltraLeap plugins](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/wiki/Installing-Unity);
  - this is our [Team](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/wiki/Team)! If you want to reach us: [click here](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/wiki/e-mail-addresses);
- - [boh]( - how to [installing Unity and UltraLeap plugins](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/wiki/Installing-Unity);)
+ - after your installation of Unity you have to install [our library]( https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/wiki/Installing-%22Assets%22);
  - if you want to see how we made our project you can go [here](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/wiki/project-steps);
