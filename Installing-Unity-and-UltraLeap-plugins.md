@@ -29,4 +29,4 @@ To play our game, instead, you have to install our directory called “Assets”
 
 ![](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/blob/main/FOTO/VI_foto.png)
 
-When you'll finally find our directory (Assets) in which there ...
+When you'll finally find our directory "Assets" click [here](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/wiki/Installing-our-%22library%22).
