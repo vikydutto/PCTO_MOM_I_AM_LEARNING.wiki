@@ -13,4 +13,12 @@ This is the first logo we created, without the background:
 This, instead, is the second, final and official one: you can see it almost everywhere in our repo:
 ![](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/blob/main/GRAFICHE/LOGHI/LOGO.png)
 
+These are the tracks we used, and created, every miniGame has a precise and different song:
+![song1](https://user-images.githubusercontent.com/81015568/153566745-3dac262a-4cbb-4a76-90d4-86bce941d600.jpeg)
+
+![song2](https://user-images.githubusercontent.com/81015568/153566749-2ca329e8-dd8b-4098-9f44-c1c25737c42b.jpeg)
+
+![song3](https://user-images.githubusercontent.com/81015568/153566752-f3e7e2d7-ba84-41b3-a4ec-6efdc8710f0f.jpeg)
+
+
 
