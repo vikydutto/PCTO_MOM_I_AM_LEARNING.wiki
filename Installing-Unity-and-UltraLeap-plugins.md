@@ -1,6 +1,4 @@
-![](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/blob/main/FOTO/logo/logo.png)
-![logo_viky](https://user-images.githubusercontent.com/81015568/153564507-3d85de4e-9615-4c44-880a-4cfb5992b3f0.png)
-
+![](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/blob/main/GRAFICHE/LOGHI/LOGO_WITHOUT_BG.png)
 ### Download Unity
 
 The first step to install Unity is this: you have to digit on your keyboard this link to download the Unity Hub: https://unity3d.com/get-unity/download.
