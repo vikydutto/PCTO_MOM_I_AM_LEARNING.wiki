@@ -1,4 +1,4 @@
-![](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/blob/main/FOTO/logo/logo.png)
+![](https://github.com/vikydutto/PCTO_MOM_I_AM_LEARNING/blob/main/GRAFICHE/LOGHI/LOGO_WITHOUT_BG.png)
 
 Hello! We are "Mom I am learning!" team! Is our pleasure to see that you’re interested in our game, we spent so much time creating it and we hope you’ll like it! So let's begin and have fun!
 We chose our team name together, we thought about the kids, in particular the ones playing in front of the TV and that their mother is calling them to eat dinner, a classic fun scene.
